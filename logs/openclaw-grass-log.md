@@ -1,1 +1,2 @@
 - 2026-02-27 17:09:36 +0900 | setup: openclaw 작업 커밋 미러 기록 시작
+- 2026-02-27 17:10:09 +0900 | 6464a40bd | fix(progress): add anti-spin handoff rules for final-report stage | source:openclaw_repo | gharam12 <gharam1234@gmail.com>
